@@ -1,0 +1,128 @@
+name: help_me
+description: "HelpMe - App de Registro de Eventos para Equipo 911"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Almacenamiento local NoSQL — rápido, sin SQL, perfecto para objetos tipo "Evento"
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Manejo de estado reactivo — patrón ChangeNotifier, estándar de Flutter
+  provider: ^6.1.2
+
+  # Captura de fotos desde cámara o galería
+  image_picker: ^1.1.2
+
+  # Rutas de almacenamiento persistente del dispositivo (para copiar fotos)
+  path_provider: ^2.1.4
+
+  # Generación de IDs únicos para cada evento
+  uuid: ^4.5.1
+
+  # Formateo de fechas en español y otros idiomas
+  intl: ^0.19.0
+
+  # Geolocalización GPS del dispositivo
+  geolocator: ^13.0.2
+
+  # Generación de documentos PDF
+  pdf: ^3.11.3
+
+  # Compartir/imprimir PDFs desde la app
+  printing: ^5.13.2
+
+  # Íconos de Material Design 3
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Generador de código para los adaptadores de Hive (TypeAdapter)
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "Assets/helpme-icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - Assets/
+  # Fuentes y assets se pueden añadir aquí si se necesitan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
