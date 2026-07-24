@@ -297,6 +297,7 @@ class _NuevoEventoScreenState extends State<NuevoEventoScreen> {
       lastDate: DateTime.now(),
     );
     if (fecha == null) return;
+    if (!mounted) return;
 
     final hora = await showTimePicker(context: context, initialTime: TimeOfDay.fromDateTime(_fecha));
     if (hora == null) return;
