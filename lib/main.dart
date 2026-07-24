@@ -5,7 +5,6 @@
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'models/evento.dart';
 import 'providers/evento_provider.dart';
 import 'screens/lista_eventos_screen.dart';
 import 'screens/acerca_de_screen.dart';
